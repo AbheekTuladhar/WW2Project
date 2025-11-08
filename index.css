@@ -1,0 +1,206 @@
+body {
+  background-color: #1E5F9A;
+  font-family: sans-serif;
+  margin: 20px;
+  text-align: left;
+
+}
+
+body p {
+  text-align: left;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/*
+===========================
+      NAVIGATION BAR
+===========================
+*/
+nav {
+  width: 1000px;
+  background-color: #2b6cb0;
+  /* bar background */
+  overflow: hidden;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+}
+
+nav ul li {
+  flex: 1;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+nav ul li:hover {
+  background-color: #1E3A8A;
+  /* hover color for that item */
+  transition: background-color 0.5s ease, color 0.3s ease;
+}
+
+nav ul li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 14px 0;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-size: 30px;
+}
+
+nav ul li a:hover {
+  color: #65B0FF;
+  font-style: italic;
+}
+
+/*
+===========================
+      IMAGES & IFRAME
+===========================
+*/
+
+iframe {
+  border-radius: 8px;
+  width: 800px;
+  height: 400px;
+  display: block;
+  margin: 5px auto;
+}
+
+img {
+  padding-top: 5px;
+  border-radius: 15px;
+  width: 2000px;
+  height: 400px;
+  transition: transform 0.3s ease;
+  display: block; /* Ensures the margin auto works */
+  margin: 0 auto; /* Centers the image horizontally */
+}
+
+img:hover {
+  transform: scale(1.03);
+}
+
+/*
+===========================
+            BOX
+===========================
+*/
+
+.box-container {
+  display: flex;
+  /* Side-by-Side arrangement */
+  justify-content: space-around;
+  /* Distribute space evenly */
+  list-style: none;
+  /* Remove the bullets from the boxes lol */
+  padding: 0px;
+  margin: 0px;
+}
+
+.box {
+  background-color: #65B0FF;
+  border: 5px solid #1E3A8A;
+  border-radius: 15px;
+  /* Rounded Corners */
+  padding: 20px;
+  margin: 10px;
+  width: 25%;
+  transition: transform 0.5s ease, background-color 0.5s ease;
+}
+
+.box h3 {
+  text-align: center;
+  margin-top: 0;
+  font-style: italic;
+}
+
+.box:hover {
+  transform: scale(1.03);
+  background-color: #7dc3ff;
+}
+
+.box ul li {
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+/*
+===========================
+          LISTS
+===========================
+*/
+ul li {
+  margin-bottom: 20px;
+  list-style-type: none;
+}
+
+/* ===========================
+      RESPONSIVE DESIGN
+==============================
+*/
+
+@media (max-width: 2000px) {
+  /* nav ul {
+    flex-direction: column;
+  } */
+
+  nav ul li a {
+    font-size: 22px;
+  }
+
+  iframe {
+    width: 90%;
+    height: 300px;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ===========================
+            FOOTER
+==============================
+*/
+footer {
+  background-color: #2b6cb0;
+  color: black;
+  margin-bottom: 5px;
+  margin-top: 5px;
+  font-size: 24px;
+}
+
+footer p {
+  text-align: center;
+}
+
+footer p a {
+  color: #7dc3ff;
+}
+
+footer p a:hover {
+  color:#00ffff
+}
+
+/* ===========================
+             MISC
+==============================
+*/
+
+.large-dot {
+  font-size: 3em;
+  vertical-align: middle;
+}
